@@ -1,0 +1,5 @@
+at > .gitignore << 'EOF'
+node_modules/
+.env
+*.png
+EOF
